@@ -1,0 +1,8 @@
+{
+  "name": "Remix ماڵی مۆبایل — دوکانی مۆبایل و چاککردنەوە",
+  "description": "دوکانی مۆبایل و ئێکسسوارات: کەڤەر، دژە شۆک، کێبڵ و شاحینە، چاککردنەوەی پڕۆفیشناڵ و پەیوەندی ڕاستەوخۆ بە واتسئەپ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
